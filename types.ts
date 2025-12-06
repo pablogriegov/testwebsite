@@ -21,6 +21,5 @@ export enum NavItem {
   PORTFOLIO = 'portfolio',
   SERVICES = 'services',
   ABOUT = 'about',
-  AI_TOOLS = 'ai-tools',
   CONTACT = 'contact'
 }

@@ -18,9 +18,7 @@ Vercel is the easiest way to deploy Vite apps.
 
 4.  **Configure Project**:
     *   **Framework Preset**: It should auto-detect as `Vite`.
-    *   **Environment Variables**:
-        *   Expand "Environment Variables".
-        *   Add `GEMINI_API_KEY` with your actual API key value.
+    *   **Environment Variables**: None needed.
     *   Click **Deploy**.
 
 Vercel will build your site and give you a live URL (e.g., `paul-griego-photography.vercel.app`).
@@ -40,11 +38,7 @@ Vercel will build your site and give you a live URL (e.g., `paul-griego-photogra
     *   **Build Command**: `npm run build`
     *   **Publish directory**: `dist`
 
-4.  **Environment Variables**:
-    *   Click "Site configuration" / "Environment variables" (or "Show advanced" during setup).
-    *   Add `GEMINI_API_KEY` and your value.
-
-5.  **Deploy Site**.
+4.  **Deploy Site**.
 
 ---
 
@@ -56,4 +50,3 @@ If you don't want to use git:
 2.  Locate the `dist` folder that was created in your project directory.
 3.  Log in to [Netlify Drop](https://app.netlify.com/drop).
 4.  Drag and drop the **`dist` folder** onto the page.
-5.  *Note: You may need to manually configure environment variables in the site settings after the initial upload for features requiring the API key to work.*
